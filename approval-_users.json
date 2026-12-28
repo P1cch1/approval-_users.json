@@ -1,0 +1,9 @@
+{
+  "users": [
+    {
+      "key": "SAGOR-12345",
+      "status": "approved",
+      "expiry": "2027-01-30"
+    }
+  ]
+}
